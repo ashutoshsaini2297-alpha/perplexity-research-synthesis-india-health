@@ -1,23 +1,19 @@
-# Perplexity Research Synthesis India Health
+# Research Synthesis: AI and Digital Health in India
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 5
-**Author:** Ashutosh Saini
+**Course:** Prompt Engineering, AI & ML for Healthcare Managers | MBA Healthcare Management  
+**Purpose:** Maintain a transparent evidence register for research claims about Indian healthcare and digital health.
 
-## Objective
-Cited research sprint with Perplexity and NotebookLM; sources scored and checked.
+## What the demo does
+`demo.py` validates the structure and completeness of `source_register.csv`. It does **not** access Perplexity, search the web, verify whether a source supports a claim, or produce a literature review.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Run
+```bash
+python demo.py
+python -m unittest -v
+```
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Evidence workflow
+For each claim, record the exact source, publication date, source type, URL, access date, and verification status. Open the source and record the specific passage or page supporting the claim. Prefer official datasets, government publications, peer-reviewed research and primary documentation. Keep conflicting findings visible.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Limitations
+A structurally valid CSV is not proof of evidence quality. Claims remain unverified until a reviewer checks the underlying sources and records the evidence. Do not describe this tool as a Perplexity integration or systematic review.
